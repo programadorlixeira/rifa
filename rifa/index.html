@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rifa Premiada — PS5 ou R$ 5.000 no Pix</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="icon" href="assets/img/trophy.svg">
+    <meta name="description" content="Participe da rifa online e concorra a um PlayStation 5 ou R$ 5.000 via Pix. Compras seguras, transparência e regulamento claro.">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container row between center">
+        <a class="brand" href="index.html">Rifa Premiada</a>
+        <nav class="nav">
+          <a href="index.html#campanha">Campanha</a>
+          <a href="regulamento.html">Regulamento</a>
+          <a href="transparencia.html">Transparência</a>
+          <a href="perfil.html" id="navPerfil">Minha conta</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <h1>Concorra a um <span class="hl">PS5</span> ou <span class="hl">R$ 5.000</span> no Pix</h1>
+              <p>Participe da nossa rifa online. Processo transparente, números limitados e pagamento via Pix. Simples, rápido e seguro.</p>
+              <a class="btn btn-primary" href="#campanha">Participar agora</a>
+              <div class="trust">
+                <span><img class="icon" src="assets/img/pix.svg" alt="Pix">Pagamento via Pix</span>
+                <span><img class="icon" src="assets/img/document.svg" alt="Regulamento">Regulamento claro</span>
+                <span><img class="icon" src="assets/img/shield.svg" alt="Transparência">Sorteio auditável</span>
+              </div>
+            </div>
+            <div class="hero-art">
+              <div class="prize-card">
+                <img src="assets/img/ps5.svg" alt="PlayStation 5" />
+                <div class="or">
+                  <span>OU</span>
+                </div>
+                <div class="pix-prize">R$ 5.000 no Pix</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="campanha" class="campaign">
+        <div class="container">
+          <div class="card">
+            <div class="row between start gap-xl">
+              <div class="col flex-1">
+                <h2>Campanha: PS5 ou R$ 5.000</h2>
+                <p class="muted">Série única | Sorteio em 30/09/2025 às 20h | Baseado na Loteria Federal</p>
+                <ul class="bullets">
+                  <li>Números de 00000 a 99999</li>
+                  <li>Preço por número: <strong>R$ 0,35</strong></li>
+                  <li>Compra mínima: 10 números</li>
+                </ul>
+
+                <div class="purchase">
+                  <h3>Escolha a quantidade</h3>
+                  <div class="qty-pills">
+                    <button class="pill" data-qty="10">10</button>
+                    <button class="pill" data-qty="30">30</button>
+                    <button class="pill" data-qty="50">50</button>
+                    <button class="pill" data-qty="100">100</button>
+                  </div>
+
+                  <div class="qty-input">
+                    <button class="step" id="btnMinus" aria-label="Diminuir">−</button>
+                    <input id="qtyInput" type="number" min="1" step="1" value="10" />
+                    <button class="step" id="btnPlus" aria-label="Aumentar">+</button>
+                  </div>
+
+                  <div class="price-line">
+                    <span>Total:</span>
+                    <strong id="totalPrice">R$ 3,50</strong>
+                  </div>
+
+                  <button id="btnComprar" class="btn btn-primary btn-lg">Selecionar números e continuar</button>
+                  <p class="micro muted">Você fará login com seu telefone para concluir.</p>
+                </div>
+              </div>
+              <div class="col info">
+                <h3>Sobre a campanha</h3>
+                <p>Transparência total: números gerados aleatoriamente e vinculados ao seu perfil. Pagamento via Pix com código copia e cola e QR Code. Regulamento completo disponível.</p>
+                <a href="regulamento.html" class="link">Ler regulamento</a>
+                <a href="transparencia.html" class="link">Ver transparência</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="faqs">
+        <div class="container">
+          <h2>Dúvidas frequentes</h2>
+          <details>
+            <summary>Como recebo meu prêmio?</summary>
+            <p>O ganhador escolhe entre o PlayStation 5 ou R$ 5.000 via Pix. Entraremos em contato pelo telefone cadastrado para validar os dados e efetuar a entrega/pagamento.</p>
+          </details>
+          <details>
+            <summary>Como é definido o número sorteado?</summary>
+            <p>Conforme regulamento, usamos o resultado da Loteria Federal na data informada para compor o número vencedor, garantindo auditabilidade.</p>
+          </details>
+          <details>
+            <summary>Posso comprar mais de um lote?</summary>
+            <p>Sim. Você pode repetir o processo quantas vezes quiser, enquanto houver disponibilidade de números.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container row between center">
+        <div>© <span id="year"></span> Rifa Premiada</div>
+        <div class="muted">Operação simulada para demonstração. Integrações serão necessárias.</div>
+      </div>
+    </footer>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+  </html>

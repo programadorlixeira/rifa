@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pagamento via Pix — Rifa Premiada</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container row between center">
+        <a class="brand" href="index.html">Rifa Premiada</a>
+        <nav class="nav">
+          <a href="index.html#campanha">Campanha</a>
+          <a href="regulamento.html">Regulamento</a>
+          <a href="transparencia.html">Transparência</a>
+          <a href="perfil.html" id="navPerfil">Minha conta</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container pad">
+      <div class="card">
+        <h1>Pagamento via Pix</h1>
+        <p>Revise os dados e finalize o pagamento para confirmar seus números.</p>
+
+        <div class="grid-2 gap-xl">
+          <div>
+            <h3>Resumo</h3>
+            <div id="paymentSummary" class="list"></div>
+
+            <h3 class="mt-lg">Pix copia e cola</h3>
+            <textarea id="pixCode" class="mono" rows="5" readonly></textarea>
+            <div class="row gap-sm mt-sm">
+              <button id="btnCopyPix" class="btn">Copiar código</button>
+              <button id="btnRefreshPix" class="btn btn-ghost">Gerar novo TXID</button>
+            </div>
+            <p class="micro muted">Use o botão acima para copiar o código e pagar no seu banco.</p>
+          </div>
+          <div>
+            <h3>QR Code Pix</h3>
+            <div id="qrBox" class="qr-box">
+              <div class="qr-placeholder">QR será exibido aqui</div>
+            </div>
+            <p class="micro muted">Renderização local de QR simplificada. Recomendado integrar uma biblioteca de QR para produção.</p>
+          </div>
+        </div>
+
+        <div class="row between center mt-lg">
+          <a class="btn btn-ghost" href="index.html#campanha">Voltar</a>
+          <button id="btnIpaid" class="btn btn-primary">Já paguei</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container row between center">
+        <div>© <span id="year"></span> Rifa Premiada</div>
+        <div class="muted">Operação simulada para demonstração. Integrações serão necessárias.</div>
+      </div>
+    </footer>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+  </html>

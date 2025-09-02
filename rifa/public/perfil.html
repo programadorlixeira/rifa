@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Minha Conta - Rifa</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar container">
+    <a class="logo" href="/" title="Home">
+      <img src="/assets/insta.svg" alt="Instagram" />
+    </a>
+    <nav class="actions">
+      <a class="btn ghost" href="/">Campanha</a>
+      <a class="btn ghost" href="/regulamento.html">Regulamento</a>
+      <button id="logoutBtn" class="btn">Sair</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Meus dados</h2>
+      <div id="me">
+        <p class="muted">Carregando...</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Minhas campanhas</h2>
+      <p>Rifa PS5 ou R$ 5.000,00</p>
+    </section>
+
+    <section class="card">
+      <h2>Números comprados</h2>
+      <p id="count" class="muted">0 números</p>
+      <div id="mine" class="numbers"></div>
+    </section>
+  </main>
+
+  <script type="module">
+    async function getJSON(url) {
+      const r = await fetch(url);
+      return r.json();
+    }
+    function el(tag, cls, text){ const e = document.createElement(tag); if(cls) e.className = cls; if(text) e.textContent = text; return e; }
+    const meBox = document.getElementById('me');
+    const mineBox = document.getElementById('mine');
+    const count = document.getElementById('count');
+    const logoutBtn = document.getElementById('logoutBtn');
+
+    logoutBtn.addEventListener('click', async () => {
+      await fetch('/api/logout', { method: 'POST' });
+      location.href = '/';
+    });
+
+    const me = await getJSON('/api/me');
+    if (!me.user) {
+      meBox.innerHTML = '<p>Você não está logado. <a href="/">Voltar</a></p>';
+    } else {
+      const form = el('div', 'profile');
+      form.appendChild(el('p', '', `Telefone: ${me.user.phone}`));
+      form.appendChild(el('p', '', `Nome: ${me.user.name}`));
+      meBox.innerHTML = '';
+      meBox.appendChild(form);
+    }
+
+    const data = await getJSON('/api/my-purchases');
+    let total = 0;
+    mineBox.innerHTML = '';
+    data.purchases.forEach(p => {
+      total += p.numbers.length;
+      const group = el('div', 'numbers-group');
+      p.numbers.forEach(n => {
+        const chip = el('span', 'num-chip', n);
+        group.appendChild(chip);
+      });
+      mineBox.appendChild(group);
+    });
+    count.textContent = `${total} números`;
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rifa PS5 ou R$ 5.000 no Pix</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar container">
+    <a class="logo" href="/" title="Home">
+      <img src="/assets/insta.svg" alt="Instagram" />
+    </a>
+    <nav class="actions">
+      <a class="btn ghost" href="#compra">Campanha</a>
+      <a class="btn ghost" href="/regulamento.html">Regulamento</a>
+      <button id="authBtn" class="btn primary">Cadastrar</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero center">
+      <h1>Rifa: PS5 ou R$ 5.000,00 no Pix</h1>
+      <p>100.000 números (00000 a 99999) por apenas R$ 0,30 cada</p>
+      <div class="banner">
+        <div class="banner-left">
+          <div class="stat">
+            <span id="sold">0</span>
+            <small>vendidos</small>
+          </div>
+          <div class="stat">
+            <span>R$ 0,30</span>
+            <small>cada número</small>
+          </div>
+        </div>
+        <div class="banner-right">PS5 ou 5K no Pix</div>
+      </div>
+    </section>
+
+    <section id="compra" class="buy card">
+      <h2>Comprar números</h2>
+      <p>Escolha a quantidade e receba números aleatórios únicos.</p>
+
+      <div class="presets">
+        <button data-qtd="1" class="chip">1</button>
+        <button data-qtd="5" class="chip">5</button>
+        <button data-qtd="10" class="chip">10</button>
+        <button data-qtd="50" class="chip best">50 • Mais vendido</button>
+        <button data-qtd="100" class="chip">100</button>
+        <button data-qtd="200" class="chip">200</button>
+      </div>
+
+      <div class="qty-picker">
+        <button id="minus" class="btn small">−</button>
+        <input id="quantity" type="number" min="1" max="1000" step="1" value="5" />
+        <button id="plus" class="btn small">+</button>
+      </div>
+
+      <div class="cta">
+        <button id="buyBtn" class="btn primary large">Comprar agora</button>
+        <span id="totalPrice" class="muted"></span>
+      </div>
+
+      <div id="result" class="result" hidden>
+        <p>Seus números:</p>
+        <div id="numbers" class="numbers"></div>
+      </div>
+    </section>
+
+    <section class="about card">
+      <h3>Sobre a campanha</h3>
+      <p>O número sorteado será definido pelo resultado do próximo sorteio da Caixa Federal, após a venda de todos os números. É a forma padrão utilizada nas rifas oficiais.</p>
+    </section>
+
+    <section class="faq card">
+      <h3>Dúvidas frequentes</h3>
+      <details>
+        <summary>Como recebo meu prêmio?</summary>
+        <p>Entraremos em contato via telefone cadastrado e você poderá optar por receber o PS5 ou R$ 5.000,00 por Pix no mesmo dia útil.</p>
+      </details>
+      <details>
+        <summary>Como é definido o número sorteado?</summary>
+        <p>Utilizamos o resultado da Loteria Federal. Após a venda total dos bilhetes, o primeiro resultado válido define o número vencedor de forma pública e auditável.</p>
+      </details>
+      <details>
+        <summary>Posso comprar mais de um lote?</summary>
+        <p>Sim! Você pode comprar quantas vezes quiser enquanto houver disponibilidade de números.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="container center footer">
+    <a class="social" href="https://instagram.com" target="_blank" rel="noreferrer">
+      <img src="/assets/insta.svg" alt="Instagram" /> Instagram
+    </a>
+  </footer>
+
+  <dialog id="authDialog">
+    <form id="authForm" method="dialog" class="auth">
+      <h3>Entrar / Cadastrar</h3>
+      <label>Telefone (WhatsApp)
+        <input id="phone" type="tel" placeholder="(xx) xxxxx-xxxx" required />
+      </label>
+      <button id="sendCode" class="btn primary" value="signup">Enviar código SMS</button>
+      <div id="codeArea" hidden>
+        <label>Código
+          <input id="code" type="text" maxlength="6" />
+        </label>
+        <button id="verifyCode" class="btn primary" value="verify">Confirmar</button>
+      </div>
+      <button class="btn ghost" value="cancel">Cancelar</button>
+      <p id="authMsg" class="muted"></p>
+    </form>
+  </dialog>
+
+  <script src="/app.js" type="module"></script>
+</body>
+<!-- Feito com carinho: tema azul, textos centralizados. -->
+</html>
+

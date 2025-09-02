@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Transparência — Rifa Premiada</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container row between center">
+        <a class="brand" href="index.html">Rifa Premiada</a>
+        <nav class="nav">
+          <a href="index.html#campanha">Campanha</a>
+          <a href="regulamento.html">Regulamento</a>
+          <a class="active" href="transparencia.html">Transparência</a>
+          <a href="perfil.html" id="navPerfil">Minha conta</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container pad">
+      <section class="card prose">
+        <h1>Transparência</h1>
+        <p>Nosso compromisso é com a clareza e auditabilidade do processo.</p>
+
+        <h2>Como definimos o ganhador</h2>
+        <ol>
+          <li>Utilizamos o resultado da Loteria Federal na data do sorteio.</li>
+          <li>Compomos o número vencedor a partir dos últimos dígitos dos prêmios principais.</li>
+          <li>Se o número não existir, aplicamos regra de aproximação superior.</li>
+        </ol>
+
+        <h2>Auditoria</h2>
+        <p>Publicaremos aqui os prints/links dos concursos, além do hash do conjunto de participantes e números para verificação pública.</p>
+      </section>
+
+      <section class="card">
+        <h3>Resumo da campanha</h3>
+        <div class="grid-2">
+          <div>
+            <div class="kpi">
+              <span class="kpi-label">Números emitidos</span>
+              <strong>100.000</strong>
+            </div>
+            <div class="kpi">
+              <span class="kpi-label">Preço por número</span>
+              <strong>R$ 0,35</strong>
+            </div>
+          </div>
+          <div>
+            <div class="kpi">
+              <span class="kpi-label">Sorteio</span>
+              <strong>30/09/2025 20:00</strong>
+            </div>
+            <div class="kpi">
+              <span class="kpi-label">Base</span>
+              <strong>Loteria Federal</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3>Ganhador</h3>
+        <div id="winnerBox" class="muted">Ainda não definido.</div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container row between center">
+        <div>© <span id="year"></span> Rifa Premiada</div>
+        <div class="muted">Operação simulada para demonstração. Integrações serão necessárias.</div>
+      </div>
+    </footer>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+  </html>

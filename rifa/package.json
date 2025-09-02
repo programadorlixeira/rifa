@@ -1,0 +1,10 @@
+{
+  "name": "rifa-prototipo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Protótipo de rifa com 100.000 números, Node HTTP + SSE, frontend estático.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
+

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Meu Perfil — Rifa</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <a class="brand" href="/" title="Home">
+          <span class="insta-icon" aria-hidden="true">🏠</span>
+        </a>
+        <h1 class="title">Meu Perfil</h1>
+        <button id="logoutBtn" class="btn btn-light">Sair</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="profile">
+        <h2>Dados pessoais</h2>
+        <div id="profileMsg" class="msg"></div>
+        <div class="form-group">
+          <label>Telefone</label>
+          <div id="phoneLabel" class="readonly"></div>
+        </div>
+        <div class="form-group">
+          <label for="nameInput">Nome</label>
+          <input id="nameInput" type="text" maxlength="80" placeholder="Seu nome" />
+        </div>
+        <div class="form-actions">
+          <button id="saveProfileBtn" class="btn btn-primary">Salvar</button>
+        </div>
+      </section>
+
+      <section class="my-numbers">
+        <h2>Meus números</h2>
+        <div id="myNumbers" class="numbers-list"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">Boa sorte! 🍀</div>
+    </footer>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/profile.js"></script>
+  </body>
+  </html>
+

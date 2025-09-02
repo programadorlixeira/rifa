@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Minha conta — Rifa Premiada</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container row between center">
+        <a class="brand" href="index.html">Rifa Premiada</a>
+        <nav class="nav">
+          <a href="index.html#campanha">Campanha</a>
+          <a href="regulamento.html">Regulamento</a>
+          <a href="transparencia.html">Transparência</a>
+          <a href="perfil.html" id="navPerfil">Minha conta</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container pad">
+      <div class="row start gap-xl wrap">
+        <aside class="sidebar card">
+          <h2>Perfil</h2>
+          <div id="profileBox" class="profile-box">
+            <!-- Filled by JS -->
+          </div>
+          <button id="btnEditProfile" class="btn">Editar dados</button>
+          <button id="btnLogout" class="btn btn-ghost">Sair</button>
+        </aside>
+
+        <section class="flex-1">
+          <div class="card">
+            <h3>Minhas campanhas</h3>
+            <div id="myCampaigns" class="list">
+              <!-- Filled by JS -->
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Números comprados</h3>
+            <div id="myNumbers" class="chips">
+              <!-- Filled by JS -->
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container row between center">
+        <div>© <span id="year"></span> Rifa Premiada</div>
+        <div class="muted">Operação simulada para demonstração. Integrações serão necessárias.</div>
+      </div>
+    </footer>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+  </html>
